@@ -1,0 +1,169 @@
+.main {
+    padding: 10px;
+    width: 100%;
+    height: 100vh;
+    color: whitesmoke;
+    overflow-y: scroll;
+    background-color: #1b1c1d;
+}
+
+.main::-webkit-scrollbar {
+    display: none;
+}
+
+.logo {
+    color: #a8a8a8;
+}
+
+.container {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    margin: 0px auto;
+    /* box-shadow: 5px 5px 5px black; */
+}
+
+@media screen and (max-width:700px) {
+    .container {
+        width: 90%;
+    }
+}
+
+.result {
+    max-height: 450px;
+    overflow-y: scroll;
+}
+
+.textInput svg {
+    background-color: transparent;
+}
+
+.textInput i {
+    background-color: #1B1C1D;
+    border: none;
+    color: whitesmoke;
+    outline: none;
+}
+
+.resultData {
+    line-height: 30px;
+    letter-spacing: 1px;
+    font-size: 18px;
+    /* font-weight: 400; */
+    padding-bottom: 20px;
+}
+
+.resultData span {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.result div {
+    margin-bottom: 20px;
+}
+
+.loader {
+    display: flex;
+    flex-direction: column;
+    width: 60vw;
+    height: 300px;
+    gap: 10px;
+    /* align-items: start; */
+    justify-content: start;
+}
+
+.loader p {
+    border-radius: 4px;
+    border: none;
+    background-color: #f6f7f8;
+    background: linear-gradient(to right, #9ed7ff, #ffffff, #9ed7ff);
+    background-size: 800px 50px;
+    height: 20px;
+    width: 100%;
+    animation: loader 3s infinite linear;
+}
+
+
+@keyframes loader {
+    0% {
+        background-position: -800px;
+    }
+
+    100% {
+        background-position: 800px;
+    }
+}
+
+.result .question {
+    float: right;
+    padding: 10px 20px;
+    background-color: #303030;
+    text-align: end;
+    font-size: 18px;
+    /* display: inline-block; */
+    margin: 20px 0px;
+    border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.result::-webkit-scrollbar {
+    display: none;
+}
+
+.result .icone {
+    width: 40px;
+    padding-bottom: 15px;
+}
+
+.prompt {
+    border: 1px solid whitesmoke;
+    padding: 20px;
+    border-radius: 20px;
+    /* margin-top: 20px; */
+    width: 110%;
+    /* box-shadow: 0px -5px 50px 20px white; */
+    box-shadow: 0 -25px 10px #1B1C1D
+}
+
+.textInput {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.textInput button {
+    border: none;
+    /* border: 1px solid black; */
+}
+
+/* .fa-paper-plane{
+    transform: rotate(45deg);
+} */
+
+.textInput i {
+    padding: 10px;
+    background-color: #1B1C1D;
+}
+
+.textInput input {
+    flex: 1;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: whitesmoke;
+    font-weight: 500;
+}
+
+.promptSti {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.promptSti img {
+    width: 20px;
+}
