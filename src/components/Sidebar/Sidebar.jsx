@@ -1,4 +1,4 @@
-import "./sidebar.css"
+import "./Sidebar.css"
 // import "./sidebar.css";
 import { assets } from "../../assets/assets"
 import { useContext, useEffect, useState } from "react"
